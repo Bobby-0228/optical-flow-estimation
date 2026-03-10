@@ -141,4 +141,3 @@ Optical flow results are visualized using color encoding:
 | Farneback | FlowNetC | FlowNetS |
 |------|------|------|
 | ![](assets/farneback.gif) | ![](assets/our_flownet_c.gif) | ![](assets/our_flownet_s.gif) |
-|
